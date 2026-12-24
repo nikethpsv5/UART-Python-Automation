@@ -7,8 +7,8 @@ from datetime import datetime
 # STEP 1: UART CONFIGURATION
 # =====================================
 
-COM_PORT = "COM5"       # Change to your COM port
-BAUD_RATE = 115200
+COM_PORT = "COM4"       # Change to your COM port
+BAUD_RATE = 9600
 
 ser = None
 
